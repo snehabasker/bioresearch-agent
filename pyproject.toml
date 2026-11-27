@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bioagent"
+version = "0.1.0"
+description = "A tool-using agent for biomedical research questions: literature retrieval (SciFact, MedCPT re-ranking) plus a drug-drug interaction graph (Decagon/TWOSIDES), with a hypothesis-check-revise loop and an evaluation on questions with known answers"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "biomedrag",
+    "httpx>=0.27",
+    "networkx>=3.2",
+    "numpy>=1.26",
+    "pyarrow>=15",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+bioagent = "bioagent.cli:main"
+
+[tool.uv.sources]
+biomedrag = { git = "https://github.com/snehabasker/biomed-rag", rev = "69be5df" }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bioagent"]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]

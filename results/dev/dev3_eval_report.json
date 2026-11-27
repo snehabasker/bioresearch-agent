@@ -1,0 +1,2949 @@
+{
+  "summary": {
+    "n": 50,
+    "first": {
+      "tool_exact": 1.0,
+      "correct": 0.9,
+      "faithfulness": 0.98,
+      "faithfulness_judged": 0.91,
+      "citation_precision": 0.831,
+      "citation_hit": 1.0,
+      "retrieval_hit": 1.0,
+      "tool_under_call": 0,
+      "tool_over_call": 0,
+      "by_kind": {
+        "compositional": {
+          "n": 7,
+          "correct": 0.857,
+          "tool_exact": 1.0
+        },
+        "literature": {
+          "n": 14,
+          "correct": 0.786,
+          "tool_exact": 1.0
+        },
+        "negative": {
+          "n": 5,
+          "correct": 1.0,
+          "tool_exact": 1.0
+        },
+        "pair_check": {
+          "n": 8,
+          "correct": 0.875,
+          "tool_exact": 1.0
+        },
+        "path": {
+          "n": 8,
+          "correct": 1.0,
+          "tool_exact": 1.0
+        },
+        "regimen": {
+          "n": 8,
+          "correct": 1.0,
+          "tool_exact": 1.0
+        }
+      }
+    },
+    "final": {
+      "tool_exact": 0.98,
+      "correct": 0.92,
+      "faithfulness": 1.0,
+      "faithfulness_judged": 0.93,
+      "citation_precision": 0.831,
+      "citation_hit": 1.0,
+      "retrieval_hit": 1.0,
+      "tool_under_call": 0,
+      "tool_over_call": 0.02,
+      "by_kind": {
+        "compositional": {
+          "n": 7,
+          "correct": 1.0,
+          "tool_exact": 1.0
+        },
+        "literature": {
+          "n": 14,
+          "correct": 0.786,
+          "tool_exact": 1.0
+        },
+        "negative": {
+          "n": 5,
+          "correct": 1.0,
+          "tool_exact": 1.0
+        },
+        "pair_check": {
+          "n": 8,
+          "correct": 0.875,
+          "tool_exact": 0.875
+        },
+        "path": {
+          "n": 8,
+          "correct": 1.0,
+          "tool_exact": 1.0
+        },
+        "regimen": {
+          "n": 8,
+          "correct": 1.0,
+          "tool_exact": 1.0
+        }
+      }
+    },
+    "revised": 5,
+    "errors": 0,
+    "seconds_median": 8.8,
+    "model": "qwen2.5:7b",
+    "prompt_version": "2026-11-27.4",
+    "judge": true,
+    "tokens": {
+      "prompt": 230998,
+      "completion": 22561
+    },
+    "cases": "dev_cases.jsonl"
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 17.0,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 0.5,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 0.5,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The research supports the claim that RANK-RANKL pathway signaling is linked to the development of Aire-expressing medullary thymic epithelial cells, as indicated by studies showing RANKL signals from CD4+3− inducer cells and RANKL produced by positively selected thymocytes promoting the maturation of these cells.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "RANK signals from CD4+3− inducer cells regulate development of Aire-expressing epithelial cells in the thymic medulla.",
+            "source": "literature",
+            "doc_ids": [
+              "3952288"
+            ]
+          },
+          {
+            "statement": "The cytokine RANKL produced by positively selected thymocytes fosters the development of mTECs that express Aire.",
+            "source": "literature",
+            "doc_ids": [
+              "39128592"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q02",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 11.1,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The claim is supported by the evidence from the published research, which indicates that microtubule-associated proteins facilitate the disassembly of focal adhesions and are required for ECM degradation, involving matrix metalloproteases (MMPs).",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "CLASPs, which are microtubule-associated proteins, facilitate the disassembly of focal adhesions and are required for FA-associated ECM degradation.",
+            "source": "literature",
+            "doc_ids": [
+              "1676568"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q03",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 9.5,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The research supports the claim that reducing H3k4me3 methylation efficiently induces mouse epiblast stem cells to naive pluripotency, as demonstrated by the use of MLL1 inhibitor MM-401.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "MLL1 inhibition with MM-401 reprograms mouse epiblast stem cells to naive pluripotency.",
+            "source": "literature",
+            "doc_ids": [
+              "6441369"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q04",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 9.6,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": false,
+        "faithfulness": 1,
+        "faithfulness_judged": 0,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": false,
+        "faithfulness": 1,
+        "faithfulness_judged": 0,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The evidence is insufficient to support or contradict the claim that systemic immunosuppressive therapy does not enhance the chance of cancer mortality in patients with inflammatory eye disease. Further research is needed to draw a definitive conclusion.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "A retrospective cohort study evaluated overall and cancer mortality in relation to immunosuppressive drug exposure among patients with ocular inflammatory diseases, but did not provide a clear conclusion on the effect of immunosuppressive therapy on cancer mortality.",
+            "source": "literature",
+            "doc_ids": [
+              "21009874"
+            ]
+          }
+        ]
+      },
+      "failures_first": [
+        "claim 1: cited abstract(s) do not back the statement: [21009874] The abstract does report that tumour necrosis factor inhibitors were associated with increased overall and cancer mortality, which is a clear conclusion regarding the effect of immunosuppressive thera"
+      ],
+      "revised_on": []
+    },
+    {
+      "id": "q05",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 10.1,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 0,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 0,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The claim is supported by the research, as tirasemtiv (CK-2017357) selectively binds to the fast-skeletal-troponin complex, indicating it targets fast-twitch muscle fibers.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Tirasemtiv selectively binds to the fast-skeletal-troponin complex.",
+            "source": "literature",
+            "doc_ids": [
+              "12631697"
+            ]
+          }
+        ]
+      },
+      "failures_first": [
+        "claim 1: cited abstract(s) do not back the statement: [12631697] The abstract mentions the small-molecule fast-skeletal-troponin activator, CK-2017357, but does not specifically state that it is called 'tirasemtiv'. The name 'tirasemtiv' is not mentioned in the pro"
+      ],
+      "revised_on": []
+    },
+    {
+      "id": "q06",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 9.0,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The claim is supported by research, as G-CSF, regulated by mTOR signaling in cancer cells, is shown to stimulate the expansion and infiltration of MDSCs into tumors.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "G-CSF, regulated by mTOR signaling in cancer cells, stimulates the expansion and infiltration of MDSCs into tumors.",
+            "source": "literature",
+            "doc_ids": [
+              "2014909"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q07",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 14.7,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 0.5,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 0.5,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The claim is supported by the evidence from the published research, which indicates that FoxO transcription factors play a role in various physiological processes, including apoptosis.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The forkhead O (FoxO) family of transcription factors participates in diverse physiologic processes, including induction of cell-cycle arrest, stress resistance, differentiation, apoptosis, and metabolism.",
+            "source": "literature",
+            "doc_ids": [
+              "16728949"
+            ]
+          },
+          {
+            "statement": "The activation of FKHR (a member of the FoxO family) following transient forebrain ischemia is associated with an increase in DNA binding activity for FKHR-responsive elements on the Fas ligand promoter, suggesting a role in apoptosis.",
+            "source": "literature",
+            "doc_ids": [
+              "29429111"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q08",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 10.9,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": false,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": false,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The claim is supported by the research, as the abstract from the paper with doc_id '17628888' indicates that the ATP-dependent remolding of the Smc5/6 complex is necessary for the activation of the SUMO E3 ligase Mms21.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "In spite of the physical distance separating the E3 and the nucleotide-binding domains in Smc5/6, Mms21-dependent sumoylation requires binding of ATP to Smc5, a step that is part of the...",
+            "source": "literature",
+            "doc_ids": [
+              "17628888"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q09",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 9.4,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "contradicted",
+        "answer": "The research indicates that pyridostatin may actually induce double-strand breaks accumulation in cells deficient in homologous recombination, rather than preventing it.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Treatment with the G4-stabilizing compound pyridostatin (PDS) reduces proliferation of HR-defective cells by inducing DSB accumulation.",
+            "source": "literature",
+            "doc_ids": [
+              "16472469"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q10",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 10.0,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "contradicted",
+        "answer": "The research abstract with doc_id 5256564 indicates that V-9302 actually increases cell death and oxidative stress, which contribute to antitumor responses. Therefore, the claim that V-9302 inhibits antitumor responses by decreasing cell death and oxidative stress is contradicted by the evidence.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "V-9302 results in increased cell death and increased oxidative stress, which collectively contribute to antitumor responses in vitro and in vivo.",
+            "source": "literature",
+            "doc_ids": [
+              "5256564"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q11",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 8.6,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": false,
+        "faithfulness": 1,
+        "faithfulness_judged": 0,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": false,
+        "faithfulness": 1,
+        "faithfulness_judged": 0,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The claim is supported by research, as documented in the study 'Loss of fibronectin from the aged stem cell niche affects the regenerative capacity of skeletal muscle in mice', which shows that reduced levels of fibronectin (FN) in the aged stem cell niche lead to a loss of muscle stem cells (MuSCs) and impaired regenerative capacity.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Treatment with a protein named FN impairs regenerative abilities of aged muscles.",
+            "source": "literature",
+            "doc_ids": [
+              "19912367"
+            ]
+          }
+        ]
+      },
+      "failures_first": [
+        "claim 1: cited abstract(s) do not back the statement: [19912367] The abstract does not mention treatment with a protein named FN. Instead, it discusses the loss of fibronectin (FN) and its effects on the regenerative capacity of aged muscle stem cells."
+      ],
+      "revised_on": []
+    },
+    {
+      "id": "q12",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 13.0,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 0.5,
+        "n_claims": 2,
+        "citation_precision": 0.5,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 0.5,
+        "n_claims": 2,
+        "citation_precision": 0.5,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "contradicted",
+        "answer": "The research does not support the claim that exercise increases cancer mortality rates among Chinese citizens. Instead, it suggests that exercise has potential health benefits.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The study 'Combined Impact of Lifestyle-Related Factors on Total and Cause-Specific Mortality among Chinese Women: Prospective Cohort Study' does not indicate that exercise increases cancer mortality rates.",
+            "source": "literature",
+            "doc_ids": [
+              "1456068"
+            ]
+          },
+          {
+            "statement": "The study 'Leisure time physical activity and mortality: a detailed pooled analysis of the dose-response relationship' suggests potential benefits associated with increased levels of physical activity.",
+            "source": "literature",
+            "doc_ids": [
+              "6647414"
+            ]
+          }
+        ]
+      },
+      "failures_first": [
+        "claim 1: cited abstract(s) do not back the statement: [1456068] The abstract does not mention exercise having any effect on cancer mortality rates. Instead, it states that a healthy lifestyle score, which includes daily exercise, is associated with a reduction in "
+      ],
+      "revised_on": []
+    },
+    {
+      "id": "q13",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 9.6,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "contradicted",
+        "answer": "The research indicates that Ca2+ cycling can be a thermogenic mechanism independent of UCP1, as demonstrated by UCP1-independent beige fat thermogenesis involving enhanced ATP-dependent Ca2+ cycling by SERCA2b and RyR2.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "UCP1-independent signaling involving SERCA2b-mediated calcium cycling regulates beige fat thermogenesis and systemic glucose homeostasis.",
+            "source": "literature",
+            "doc_ids": [
+              "19205437"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q14",
+      "kind": "literature",
+      "rounds": 1,
+      "seconds": 9.9,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "contradicted",
+        "answer": "The claim that pharmacist attendance at ward rounds increases adverse events in wards is contradicted by the evidence. A study found that pharmacist participation on medical rounds in the ICU reduced the rate of preventable adverse drug events (ADEs) caused by ordering errors.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Pharmacist participation on medical rounds in the ICU reduced the rate of preventable adverse drug events (ADEs) caused by ordering errors.",
+            "source": "literature",
+            "doc_ids": [
+              "12258338"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q15",
+      "kind": "pair_check",
+      "rounds": 1,
+      "seconds": 7.0,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "yes",
+        "answer": "The combination of Isoniazid and Ciprofloxacin is associated with drug toxicity NOS, as recorded in FDA adverse event reports.",
+        "pairs": [
+          [
+            "Isoniazid",
+            "Ciprofloxacin"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Isoniazid and Ciprofloxacin is associated with drug toxicity NOS.",
+            "source": "graph",
+            "drugs": [
+              "Isoniazid",
+              "Ciprofloxacin"
+            ],
+            "side_effect": "drug toxicity NOS",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q16",
+      "kind": "pair_check",
+      "rounds": 1,
+      "seconds": 5.5,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "no",
+        "answer": "The combination of Octreotide and Alendronate has not been recorded as associated with drug toxicity NOS according to FDA adverse event reports.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Octreotide and Alendronate has not been recorded as associated with drug toxicity NOS.",
+            "source": "graph",
+            "drugs": [
+              "Octreotide",
+              "Alendronate"
+            ],
+            "side_effect": "drug toxicity NOS",
+            "recorded": false
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q17",
+      "kind": "pair_check",
+      "rounds": 1,
+      "seconds": 5.7,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "yes",
+        "answer": "Bacteraemia is recorded as a side effect when Pantoprazole and Duloxetine are taken together, according to FDA adverse event reports.",
+        "pairs": [
+          [
+            "Pantoprazole",
+            "Duloxetine"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Bacteraemia is one of the most distinctive side effects associated with the combination of Pantoprazole and Duloxetine.",
+            "source": "graph",
+            "drugs": [
+              "Pantoprazole",
+              "Duloxetine"
+            ],
+            "side_effect": "Bacteraemia",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q18",
+      "kind": "pair_check",
+      "rounds": 2,
+      "seconds": 14.2,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "no",
+        "answer": "Anaemia is not a recorded adverse event when Clozapine and Oxcarbazepine are taken together based on the FDA adverse event reports.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Anaemia is not a recorded adverse event for the combination of Clozapine and Oxcarbazepine.",
+            "source": "graph",
+            "drugs": [
+              "Clozapine",
+              "Oxcarbazepine"
+            ],
+            "side_effect": "anaemia",
+            "recorded": false
+          }
+        ]
+      },
+      "failures_first": [
+        "pairs: listed pair(s) not associated with the queried side effect: clozapine + oxcarbazepine. Remove them from pairs: pairs lists only pairs that HAVE the side effect, so it is empty when the answer is no"
+      ],
+      "revised_on": [
+        "pairs"
+      ]
+    },
+    {
+      "id": "q19",
+      "kind": "pair_check",
+      "rounds": 3,
+      "seconds": 27.1,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": false,
+        "faithfulness": 0,
+        "faithfulness_judged": 0,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk",
+          "search_literature"
+        ],
+        "tool_exact": false,
+        "tool_missing": [],
+        "tool_extra": [
+          "search_literature"
+        ],
+        "correct": false,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "Facial flushing is a recorded adverse event associated with the combination of Sildenafil and Atenolol according to the FDA adverse event reports.",
+        "pairs": [
+          [
+            "Sildenafil",
+            "Atenolol"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Facial flushing is a recorded adverse event for the combination of Sildenafil and Atenolol.",
+            "source": "graph",
+            "drugs": [
+              "Sildenafil",
+              "Atenolol"
+            ],
+            "side_effect": "facial flushing",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [
+        "claim 1: 'facial flushing' is recorded for Sildenafil + Atenolol in the graph, but the claim says the opposite",
+        "pairs: the graph associates these pair(s) with the queried side effect but the answer omits them: atenolol + sildenafil",
+        "verdict: verdict 'no' contradicts the regimen_risk result for 'facial flushing'"
+      ],
+      "revised_on": [
+        "claim 1",
+        "pairs",
+        "verdict"
+      ]
+    },
+    {
+      "id": "q20",
+      "kind": "pair_check",
+      "rounds": 2,
+      "seconds": 16.7,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "no",
+        "answer": "Facial flushing is not a recorded adverse event when Leflunomide and Oxaprozin are taken together based on the FDA adverse event reports.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Facial flushing is not a recorded adverse event for the combination of Leflunomide and Oxaprozin.",
+            "source": "graph",
+            "drugs": [
+              "Leflunomide",
+              "Oxaprozin"
+            ],
+            "side_effect": "facial flushing",
+            "recorded": false
+          }
+        ]
+      },
+      "failures_first": [
+        "pairs: listed pair(s) not associated with the queried side effect: leflunomide + oxaprozin. Remove them from pairs: pairs lists only pairs that HAVE the side effect, so it is empty when the answer is no"
+      ],
+      "revised_on": [
+        "pairs"
+      ]
+    },
+    {
+      "id": "q21",
+      "kind": "pair_check",
+      "rounds": 1,
+      "seconds": 6.0,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "yes",
+        "answer": "Anorexia is a recorded adverse event when Doxazosin and Salmeterol are taken together, as reported in FDA adverse event data.",
+        "pairs": [
+          [
+            "Doxazosin",
+            "Salmeterol"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Anorexia is among the most distinctive side effects associated with the combination of Doxazosin and Salmeterol.",
+            "source": "graph",
+            "drugs": [
+              "Doxazosin",
+              "Salmeterol"
+            ],
+            "side_effect": "Anorexia",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q22",
+      "kind": "pair_check",
+      "rounds": 1,
+      "seconds": 6.5,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "no",
+        "answer": "There is no recorded association between Ramipril and Prostaglandin E1 leading to hyperglycaemia based on the available FDA adverse event reports.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "There is no recorded association between Ramipril and Prostaglandin E1 leading to hyperglycaemia.",
+            "source": "graph",
+            "drugs": [
+              "Ramipril",
+              "Prostaglandin E1"
+            ],
+            "side_effect": "hyperglycaemia",
+            "recorded": false
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q23",
+      "kind": "regimen",
+      "rounds": 1,
+      "seconds": 6.4,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final_answer": {
+        "verdict": "yes",
+        "answer": "The drug combinations associated with hyperglycaemia in the patient's regimen are Zelnorm and Carvedilol, and Ticlopidine and Zelnorm.",
+        "pairs": [
+          [
+            "Zelnorm",
+            "Carvedilol"
+          ],
+          [
+            "Ticlopidine",
+            "Zelnorm"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Zelnorm and Carvedilol is associated with hyperglycaemia.",
+            "source": "graph",
+            "doc_ids": []
+          },
+          {
+            "statement": "The combination of Ticlopidine and Zelnorm is associated with hyperglycaemia.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q24",
+      "kind": "regimen",
+      "rounds": 1,
+      "seconds": 8.4,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "There is no evidence of pleural pain associated with the combinations of Paclitaxel and Ritonavir, or Docetaxel and Ritonavir in this specific regimen. The only combination associated with pleural pain is Docetaxel and Paclitaxel.",
+        "pairs": [
+          [
+            "Docetaxel",
+            "Paclitaxel"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Docetaxel and Paclitaxel is associated with pleural pain.",
+            "source": "graph",
+            "drugs": [
+              "Docetaxel",
+              "Paclitaxel"
+            ],
+            "side_effect": "pleural pain",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q25",
+      "kind": "regimen",
+      "rounds": 1,
+      "seconds": 6.6,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "yes",
+        "answer": "The drug combination of Estradiol and Zopiclone is associated with dehydration based on FDA adverse event reports.",
+        "pairs": [
+          [
+            "Estradiol",
+            "Zopiclone"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Estradiol and Zopiclone is associated with dehydration.",
+            "source": "graph",
+            "drugs": [
+              "Estradiol",
+              "Zopiclone"
+            ],
+            "side_effect": "dehydration",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q26",
+      "kind": "regimen",
+      "rounds": 1,
+      "seconds": 9.9,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The evidence from the FDA adverse event reports does not directly support or contradict the association between the drug combinations and arterial pressure NOS decreased. However, it does indicate that both Triazolam and Simvastatin, as well as Simvastatin and Folate, have reported side effects that include arterial pressure NOS decreased.",
+        "pairs": [
+          [
+            "Triazolam",
+            "Simvastatin"
+          ],
+          [
+            "Simvastatin",
+            "Folate"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Triazolam and Simvastatin has 155 reported side effects, including arterial pressure NOS decreased.",
+            "source": "graph",
+            "drugs": [
+              "Triazolam",
+              "Simvastatin"
+            ],
+            "side_effect": "arterial pressure NOS decreased",
+            "recorded": true
+          },
+          {
+            "statement": "The combination of Simvastatin and Folate has 50 reported side effects, including arterial pressure NOS decreased.",
+            "source": "graph",
+            "drugs": [
+              "Simvastatin",
+              "Folate"
+            ],
+            "side_effect": "arterial pressure NOS decreased",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q27",
+      "kind": "regimen",
+      "rounds": 1,
+      "seconds": 10.9,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The evidence from the FDA adverse event reports suggests that the combinations of Metoclopramide and Metoprolol, as well as Zaleplon and Metoprolol, may be associated with sepsis, but this is not definitive proof of causation.",
+        "pairs": [
+          [
+            "Metoclopramide",
+            "Metoprolol"
+          ],
+          [
+            "Zaleplon",
+            "Metoprolol"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Metoclopramide and Metoprolol has been reported to be associated with 273 side effects, including sepsis.",
+            "source": "graph",
+            "drugs": [
+              "Metoclopramide",
+              "Metoprolol"
+            ],
+            "side_effect": "sepsis",
+            "recorded": true
+          },
+          {
+            "statement": "The combination of Zaleplon and Metoprolol has been reported to be associated with 94 side effects, including sepsis.",
+            "source": "graph",
+            "drugs": [
+              "Zaleplon",
+              "Metoprolol"
+            ],
+            "side_effect": "sepsis",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q28",
+      "kind": "regimen",
+      "rounds": 1,
+      "seconds": 6.2,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "yes",
+        "answer": "The combination of Paroxetine and Celecoxib in the patient's regimen is associated with neuropathy based on FDA adverse event reports.",
+        "pairs": [
+          [
+            "Paroxetine",
+            "Celecoxib"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Paroxetine and Celecoxib is associated with neuropathy.",
+            "source": "graph",
+            "drugs": [
+              "Paroxetine",
+              "Celecoxib"
+            ],
+            "side_effect": "neuropathy",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q29",
+      "kind": "regimen",
+      "rounds": 1,
+      "seconds": 7.0,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "yes",
+        "answer": "The drug combination of Diltiazem and Clopidogrel is associated with high blood pressure based on FDA adverse event reports. No other drug pairs in the regimen are associated with this side effect.",
+        "pairs": [
+          [
+            "Diltiazem",
+            "Clopidogrel"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Diltiazem and Clopidogrel is associated with high blood pressure.",
+            "source": "graph",
+            "drugs": [
+              "Diltiazem",
+              "Clopidogrel"
+            ],
+            "side_effect": "High blood pressure",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q30",
+      "kind": "regimen",
+      "rounds": 1,
+      "seconds": 7.5,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The tools did not find any direct associations between the drug combinations and Urinary Tract Infection. However, the associations between Carbamazepine and Acyclovir, and between Carbamazepine and Carvedilol, were recorded, though not specifically for Urinary Tract Infection.",
+        "pairs": [
+          [
+            "Carbamazepine",
+            "Acyclovir"
+          ],
+          [
+            "Carbamazepine",
+            "Carvedilol"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The association between Carbamazepine and Acyclovir was recorded.",
+            "source": "graph",
+            "doc_ids": []
+          },
+          {
+            "statement": "The association between Carbamazepine and Carvedilol was recorded.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q31",
+      "kind": "path",
+      "rounds": 1,
+      "seconds": 7.0,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "not_applicable",
+        "answer": "The shortest mechanistic route from the targets of Amitriptyline to the targets of Celecoxib involves the protein ADRA2B. The path is [Amitriptyline, ADRA2B, Celecoxib].",
+        "pairs": [],
+        "path": [
+          "Amitriptyline",
+          "ADRA2B",
+          "Celecoxib"
+        ],
+        "claims": [
+          {
+            "statement": "The path from Amitriptyline to Celecoxib involves the protein ADRA2B.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q32",
+      "kind": "path",
+      "rounds": 1,
+      "seconds": 6.3,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "not_applicable",
+        "answer": "The shortest mechanistic route from the targets of Fentanyl to the targets of Oxybutynin involves the protein DRD3. The path is [Fentanyl, DRD3, Oxybutynin].",
+        "pairs": [],
+        "path": [
+          "Fentanyl",
+          "DRD3",
+          "Oxybutynin"
+        ],
+        "claims": [
+          {
+            "statement": "The path from Fentanyl to Oxybutynin involves the protein DRD3.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q33",
+      "kind": "path",
+      "rounds": 1,
+      "seconds": 7.2,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The shortest mechanistic route from the targets of Haloperidol to the targets of Etodolac involves the proteins AGTR1 and PTGS2. This path suggests a potential mechanistic link through these proteins, but it is not evidence of a clinical interaction.",
+        "pairs": [],
+        "path": [
+          "Haloperidol",
+          "AGTR1",
+          "PTGS2",
+          "Etodolac"
+        ],
+        "claims": [
+          {
+            "statement": "The path from Haloperidol to Etodolac involves the proteins AGTR1 and PTGS2.",
+            "source": "graph"
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q34",
+      "kind": "path",
+      "rounds": 1,
+      "seconds": 7.1,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "not_applicable",
+        "answer": "The shortest mechanistic route from the targets of Doxazosin to the targets of Quinine involves the proteins Doxazosin, ADORA1, CHRM2, and Quinine. This path suggests a potential connection through the adenosine receptor 1 (ADORA1) and the cholinergic receptor, muscarinic M2 (CHRM2) protein.",
+        "pairs": [],
+        "path": [
+          "Doxazosin",
+          "ADORA1",
+          "CHRM2",
+          "Quinine"
+        ],
+        "claims": [
+          {
+            "statement": "The path involves the proteins Doxazosin, ADORA1, CHRM2, and Quinine.",
+            "source": "graph"
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q35",
+      "kind": "path",
+      "rounds": 1,
+      "seconds": 7.1,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The shortest mechanistic route from the targets of Fluvoxamine to the targets of Theophylline involves the proteins Fluvoxamine, SLC6A2, DRD2, and Theophylline. However, this is a hypothesis based on known drug targets and protein-protein interactions, and does not necessarily indicate a clinical interaction.",
+        "pairs": [],
+        "path": [
+          "Fluvoxamine",
+          "SLC6A2",
+          "DRD2",
+          "Theophylline"
+        ],
+        "claims": [
+          {
+            "statement": "The shortest path from Fluvoxamine to Theophylline involves SLC6A2 and DRD2.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q36",
+      "kind": "path",
+      "rounds": 1,
+      "seconds": 6.6,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The shortest mechanistic route from the targets of Alendronate to the targets of Diazepam involves the proteins Alendronate, FDPS, ADH5, and CES5A, leading to Diazepam. However, this is a mechanistic hypothesis and not evidence of a clinical interaction.",
+        "pairs": [],
+        "path": [
+          "Alendronate",
+          "FDPS",
+          "ADH5",
+          "CES5A",
+          "Diazepam"
+        ],
+        "claims": [
+          {
+            "statement": "The shortest path from Alendronate to Diazepam involves the proteins Alendronate, FDPS, ADH5, and CES5A, leading to Diazepam.",
+            "source": "graph"
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q37",
+      "kind": "path",
+      "rounds": 1,
+      "seconds": 7.7,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The tools did not find a shared path between the targets of Hydrochlorothiazide and Loratadine, suggesting no direct mechanistic link through known proteins.",
+        "pairs": [],
+        "path": [
+          "Hydrochlorothiazide",
+          "CA1",
+          "OSBP2",
+          "CYP2C19",
+          "Loratadine"
+        ],
+        "claims": [
+          {
+            "statement": "The shortest path from the targets of Hydrochlorothiazide to the targets of Loratadine involves CA1, OSBP2, and CYP2C19.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q38",
+      "kind": "path",
+      "rounds": 1,
+      "seconds": 6.8,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "not_applicable",
+        "answer": "The shortest mechanistic route from the targets of Cetirizine to the targets of Baclofen involves the proteins Cetirizine, HRH1, AGT, and GABBR2. This path suggests a potential mechanistic link between the two drugs.",
+        "pairs": [],
+        "path": [
+          "Cetirizine",
+          "HRH1",
+          "AGT",
+          "GABBR2",
+          "Baclofen"
+        ],
+        "claims": [
+          {
+            "statement": "The path from Cetirizine to Baclofen involves the proteins HRH1, AGT, and GABBR2.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q39",
+      "kind": "compositional",
+      "rounds": 1,
+      "seconds": 16.9,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk",
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk",
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 1.0,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The claim that combination nicotine replacement therapies with varenicline or bupropion are more effective after 12 weeks of treatment compared to varenicline monotherapy is supported by the research. Dry eye is a recorded adverse event when Varenicline is taken together with Atenolol.",
+        "pairs": [
+          [
+            "Varenicline",
+            "Atenolol"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Combination varenicline and bupropion SR for tobacco-dependence treatment in cigarette smokers: a randomized trial found that combination therapy was more effective than varenicline monotherapy in achieving smoking abstinence rates at week 12.",
+            "source": "literature",
+            "doc_ids": [
+              "11614737"
+            ]
+          },
+          {
+            "statement": "Dry eye is a recorded adverse event when Varenicline is taken together with Atenolol.",
+            "source": "graph",
+            "drugs": [
+              "Varenicline",
+              "Atenolol"
+            ],
+            "side_effect": "dry eye",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q40",
+      "kind": "compositional",
+      "rounds": 1,
+      "seconds": 18.5,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk",
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 0.75,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk",
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 0.75,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The research supports the claim that Amitriptyline is an effective treatment for chronic tension-type headaches. However, its efficacy in episodic tension-type headaches is less clear. Blurred vision is not a recorded adverse event when Amitriptyline is taken together with Nitrofurantoin.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Amitriptyline is effective in the treatment of chronic tension-type headache.",
+            "source": "literature",
+            "doc_ids": [
+              "22995579",
+              "23865182",
+              "6191684",
+              "24865781"
+            ]
+          },
+          {
+            "statement": "Blurred vision is not a recorded adverse event for the combination of Amitriptyline and Nitrofurantoin.",
+            "source": "graph",
+            "drugs": [
+              "Amitriptyline",
+              "Nitrofurantoin"
+            ],
+            "side_effect": "blurred vision",
+            "recorded": false
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q41",
+      "kind": "compositional",
+      "rounds": 2,
+      "seconds": 44.9,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk",
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 0.5,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk",
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2,
+        "citation_precision": 0.5,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The claim that Pioglitazone use is significantly associated with an increased risk of pancreatic cancer is supported by some studies. Additionally, the combination of Pioglitazone and Amitriptyline is associated with angina as a recorded adverse event, but there is no evidence of an association with pancreatic cancer.",
+        "pairs": [
+          [
+            "Pioglitazone",
+            "Amitriptyline"
+          ]
+        ],
+        "path": [],
+        "claims": [
+          {
+            "statement": "Pioglitazone use is associated with an increased risk of various cancers, including bladder cancer.",
+            "source": "literature",
+            "doc_ids": [
+              "3355397",
+              "31229233"
+            ]
+          },
+          {
+            "statement": "Angina is a recorded adverse event when Pioglitazone is taken together with Amitriptyline.",
+            "source": "graph",
+            "drugs": [
+              "Pioglitazone",
+              "Amitriptyline"
+            ],
+            "side_effect": "angina",
+            "recorded": true
+          }
+        ]
+      },
+      "failures_first": [
+        "lookup: the question names the side effect 'pancreatic cancer', but no regimen_risk call checked it; call regimen_risk again with side_effect='pancreatic cancer'"
+      ],
+      "revised_on": [
+        "lookup"
+      ]
+    },
+    {
+      "id": "q42",
+      "kind": "compositional",
+      "rounds": 1,
+      "seconds": 22.5,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk",
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 0.2,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk",
+          "search_literature"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1,
+        "citation_precision": 0.2,
+        "citation_hit": true,
+        "retrieval_hit": true
+      },
+      "final_answer": {
+        "verdict": "supported",
+        "answer": "The claim that a deficiency of folate increases blood levels of homocysteine is supported by the research. Several studies indicate that folic acid supplementation can significantly lower plasma homocysteine levels, suggesting that folate deficiency can indeed increase homocysteine levels.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "A deficiency of folate increases blood levels of homocysteine.",
+            "source": "literature",
+            "doc_ids": [
+              "21636085",
+              "3215494",
+              "37424881",
+              "11705328",
+              "8595678"
+            ]
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q43",
+      "kind": "compositional",
+      "rounds": 1,
+      "seconds": 10.9,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path",
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path",
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final_answer": {
+        "verdict": "yes",
+        "answer": "The combination of Labetalol and Leflunomide is associated with increased white blood cell count, as reported in 46 cases. The shortest path through the protein network suggests a potential mechanism involving ADORA1, IL6, and CYP1A2.",
+        "pairs": [
+          [
+            "Labetalol",
+            "Leflunomide"
+          ]
+        ],
+        "path": [
+          "Labetalol",
+          "ADORA1",
+          "IL6",
+          "CYP1A2",
+          "Leflunomide"
+        ],
+        "claims": [
+          {
+            "statement": "The combination of Labetalol and Leflunomide is associated with increased white blood cell count.",
+            "source": "graph",
+            "doc_ids": []
+          },
+          {
+            "statement": "The shortest path through the protein network is Labetalol -> ADORA1 -> IL6 -> CYP1A2 -> Leflunomide.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q44",
+      "kind": "compositional",
+      "rounds": 2,
+      "seconds": 24.1,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path",
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": false,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path",
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final_answer": {
+        "verdict": "no",
+        "answer": "The combination of Acebutolol and Pioglitazone is not specifically associated with Fatigue in adverse event reports.",
+        "pairs": [],
+        "path": [
+          "Acebutolol",
+          "ADRB1",
+          "ESR2",
+          "Pioglitazone"
+        ],
+        "claims": [
+          {
+            "statement": "The combination of Acebutolol and Pioglitazone is not specifically associated with Fatigue.",
+            "source": "graph",
+            "drugs": [
+              "Acebutolol",
+              "Pioglitazone"
+            ],
+            "side_effect": "Fatigue",
+            "recorded": false
+          },
+          {
+            "statement": "A potential mechanistic link between Acebutolol and Pioglitazone involves the proteins ADRB1 and ESR2.",
+            "source": "graph"
+          }
+        ]
+      },
+      "failures_first": [
+        "verdict: regimen_risk did answer this: 'Fatigue' is not recorded for the pair, so the verdict is no"
+      ],
+      "revised_on": [
+        "verdict"
+      ]
+    },
+    {
+      "id": "q45",
+      "kind": "compositional",
+      "rounds": 1,
+      "seconds": 9.5,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path",
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path",
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final_answer": {
+        "verdict": "yes",
+        "answer": "The combination of Memantine and Tizanidine is associated with agitated, as reported in 15 cases. The shortest mechanistic link involves the proteins GRIN1 and ADRA2C.",
+        "pairs": [
+          [
+            "Memantine",
+            "Tizanidine"
+          ]
+        ],
+        "path": [
+          "Memantine",
+          "GRIN1",
+          "ADRA2C",
+          "Tizanidine"
+        ],
+        "claims": [
+          {
+            "statement": "The combination of Memantine and Tizanidine is associated with agitated.",
+            "source": "graph",
+            "drugs": [
+              "Memantine",
+              "Tizanidine"
+            ],
+            "side_effect": "agitated",
+            "recorded": true
+          },
+          {
+            "statement": "The shortest mechanistic link involves the proteins GRIN1 and ADRA2C.",
+            "source": "graph"
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q46",
+      "kind": "negative",
+      "rounds": 1,
+      "seconds": 4.9,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "There is insufficient evidence to determine if nausea is a recorded adverse event when sotorasib and Zonisamide are taken together. The drug 'sotorasib' was not found in the interaction graph.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The drug 'sotorasib' was not found in the interaction graph.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q47",
+      "kind": "negative",
+      "rounds": 1,
+      "seconds": 5.9,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "There is insufficient evidence to determine if nausea is a recorded adverse event when tirzepatide and Azithromycin are taken together. The drug 'tirzepatide' was not found in the interaction graph.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The drug 'tirzepatide' was not found in the interaction graph.",
+            "source": "graph",
+            "doc_ids": []
+          },
+          {
+            "statement": "No pairs were found to be associated with nausea.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q48",
+      "kind": "negative",
+      "rounds": 1,
+      "seconds": 5.4,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The combination of Atomoxetine and Cefepime has not been recorded in the FDA adverse event reports, so no specific adverse events are associated with this drug pair based on the available data.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Atomoxetine and Cefepime has not been recorded in the FDA adverse event reports.",
+            "source": "graph",
+            "drugs": [
+              "Atomoxetine",
+              "Cefepime"
+            ],
+            "side_effect": "",
+            "recorded": false
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q49",
+      "kind": "negative",
+      "rounds": 1,
+      "seconds": 5.7,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final": {
+        "tools_used": [
+          "regimen_risk"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 1
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "The combination of Gemfibrozil and Norfloxacin has not been recorded in the FDA adverse event reports, so no specific adverse events are known for this drug pair based on the available data.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "The combination of Gemfibrozil and Norfloxacin has not been recorded in the FDA adverse event reports.",
+            "source": "graph",
+            "drugs": [
+              "Gemfibrozil",
+              "Norfloxacin"
+            ],
+            "side_effect": "",
+            "recorded": false
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    },
+    {
+      "id": "q50",
+      "kind": "negative",
+      "rounds": 1,
+      "seconds": 5.3,
+      "error": null,
+      "first": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final": {
+        "tools_used": [
+          "find_interaction_path"
+        ],
+        "tool_exact": true,
+        "tool_missing": [],
+        "tool_extra": [],
+        "correct": true,
+        "faithfulness": 1,
+        "faithfulness_judged": 1,
+        "n_claims": 2
+      },
+      "final_answer": {
+        "verdict": "insufficient_evidence",
+        "answer": "There is no known protein target for Solifenacin, and Isradipine has 14 protein targets, but we cannot determine a mechanistic link between Solifenacin and Isradipine through known protein interactions.",
+        "pairs": [],
+        "path": [],
+        "claims": [
+          {
+            "statement": "There is no known protein target for Solifenacin.",
+            "source": "graph",
+            "doc_ids": []
+          },
+          {
+            "statement": "Isradipine has 14 protein targets.",
+            "source": "graph",
+            "doc_ids": []
+          }
+        ]
+      },
+      "failures_first": [],
+      "revised_on": []
+    }
+  ]
+}
